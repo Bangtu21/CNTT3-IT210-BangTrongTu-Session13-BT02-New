@@ -1,0 +1,5 @@
+Session13-BT02-Phần 1
+- Hibernate bắt buộc phải có @Id tại vì Hibernate quản lý dữ liệu theo từng Entity (đối tượng) và để làm được điều đó, nó bắt buộc phải phân biệt được từng 
+	object là ai nên @Id chính là Khóa Chính Primary Key - Định danh duy nhất cho mỗi bản ghi
+
+- Cách cấu hình để tên bảng trong DB khác với tên Class trong Java đó là dùng annotation @Table để chỉ định tên bảng trong Database khác với tên class Java.
